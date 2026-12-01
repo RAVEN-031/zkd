@@ -1,0 +1,12 @@
+[mode_tile]
+selectable_bg_color=#9b72cf44
+selectable_border_color=#b794f499
+label_color=#ffffffff
+label_select_color=#f6e05eff
+
+[mode_floating]
+source=detect
+selectable_bg_color=#7c52b8cc
+selectable_border_color=#d6bcfaee
+label_color=#ffffffff
+label_select_color=#f6e05eff
