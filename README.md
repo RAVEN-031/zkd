@@ -1,5 +1,7 @@
-<div align="center">ZKD - Zero Knowledge Dotfiles</div>
-My personal, highly opinionated dotfiles configured to optimize keyboard centered workflow with minimized need for trackpad/mouse for cursor navigation.
+<div align="center">
+  <h1>ZKD - Zero Knowledge Dotfiles</h1>
+  My personal, highly opinionated dotfiles configured to optimize keyboard centered workflow with minimized need for trackpad/mouse for cursor navigation.
+</div>
 
 ## Why the edgy name?
 
@@ -18,7 +20,25 @@ Simply put, for the most part, only I know how to operate my desktop due to pers
 
 ## Packages
 
-- Noctalia Shell
+- [Noctalia](https://github.com/noctalia-dev/noctalia)
 - Fastfetch
 - wl-kbptr
 - nvim
+- yazi
+- eza
+- zoxide
+- fzf
+
+## Shortcuts
+
+to be added
+
+## Gallery
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/4e4200b6-0f05-405f-8e7b-bbc8e5778acc" />
+
+> First screen
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7f9f15cd-6818-44d9-a439-296d96601742" />
+
+> Second screen
